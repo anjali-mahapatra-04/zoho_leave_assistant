@@ -1,0 +1,181 @@
+2025-11-11 00:17:07,353 | INFO | zoho_leave_agent | Apply leave request: employee_id='IN0635' leave_type='Sick' from_date='2025-11-12' to_date='2025-11-14' reason='Fever and cold'
+2025-11-11 00:17:07,356 | INFO | zoho_leave_agent | Refreshing Zoho access token...
+2025-11-11 00:17:09,444 | ERROR | zoho_leave_agent | Error in apply_leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 47, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 57, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 44, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 34, in refresh_access_token
+    token = data["access_token"]
+            ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'access_token'
+2025-11-11 07:49:28,822 | INFO | zoho_leave_agent | Apply leave request: employee_id='IN0635' leave_type='Sick' from_date='2025-11-12' to_date='2025-11-14' reason='Fever and cold'
+2025-11-11 07:49:28,834 | INFO | zoho_leave_agent | Refreshing Zoho access token...
+2025-11-11 07:49:30,575 | ERROR | zoho_leave_agent | Error in apply_leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 47, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 57, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 44, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 34, in refresh_access_token
+    token = data["access_token"]
+            ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'access_token'
+2025-11-11 10:44:52,145 | INFO | zoho_leave_agent | Apply leave request: employee_id='IN0635' leave_type='Sick' from_date='2025-11-12' to_date='2025-11-14' reason='Fever and cold'
+2025-11-11 10:44:52,147 | INFO | zoho_leave_agent | Refreshing Zoho access token...
+2025-11-11 10:44:53,711 | ERROR | zoho_leave_agent | Error in apply_leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 47, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 57, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 44, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 34, in refresh_access_token
+    token = data["access_token"]
+            ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'access_token'
+2025-11-11 11:56:36,239 | INFO | zoho_leave_agent | Apply leave request: employee_id='IN0635' leave_type='Sick' from_date='2025-11-12' to_date='2025-11-14' reason='Fever and cold'
+2025-11-11 11:56:36,249 | INFO | zoho_leave_agent | Refreshing Zoho access token...
+2025-11-11 11:56:38,494 | ERROR | zoho_leave_agent | Error in apply_leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 47, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 57, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 44, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 34, in refresh_access_token
+    token = data["access_token"]
+            ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'access_token'
+2025-11-11 12:20:06,307 | INFO | zoho_leave_agent | Apply leave request: employee_id='IN0635' leave_type='Sick' from_date='2025-11-12' to_date='2025-11-14' reason='Fever and cold'
+2025-11-11 12:20:06,324 | INFO | zoho_leave_agent | Refreshing Zoho access token...
+2025-11-11 12:20:09,083 | ERROR | zoho_leave_agent | Error in apply_leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 47, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 57, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 44, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 34, in refresh_access_token
+    token = data["access_token"]
+            ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'access_token'
+2025-11-11 22:02:33,718 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:02:33,722 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:02:33,723 | INFO | zoho_leave_agent | Refreshing Zoho access token...
+2025-11-11 22:02:34,907 | INFO | zoho_leave_agent | \u2705 Access token refreshed successfully.
+2025-11-11 22:02:34,911 | INFO | zoho_leave_agent | Applying leave for None via https://people.zoho.in/people/api/forms/json/leave/insertRecord
+2025-11-11 22:02:35,991 | INFO | zoho_leave_agent | Zoho Response [401]: {"response":{"message":"Error occurred","uri":"/api/forms/json/leave/insertRecord","errors":{"code":7218,"message":"Invalid OAuth Scope."},"status":1}}
+
+2025-11-11 22:02:35,991 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 190, in apply_leave
+    raise Exception("Unauthorized: Access token invalid or expired.")
+Exception: Unauthorized: Access token invalid or expired.
+2025-11-11 22:07:07,674 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:07:07,675 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:07:07,675 | INFO | zoho_leave_agent | \U0001f504 Refreshing Zoho access token...
+2025-11-11 22:07:08,632 | INFO | zoho_leave_agent | \u2705 Access token refreshed successfully.
+2025-11-11 22:07:08,636 | INFO | zoho_leave_agent | \U0001f4e4 Applying leave for employee: 46224000012838001
+2025-11-11 22:07:09,579 | INFO | zoho_leave_agent | Zoho Response [401]: {"response":{"message":"Error occurred","uri":"/api/forms/json/leave/insertRecord","errors":{"code":7218,"message":"Invalid OAuth Scope."},"status":1}}
+
+2025-11-11 22:07:09,579 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 204, in apply_leave
+    raise Exception("Unauthorized: Access token invalid or expired.")
+Exception: Unauthorized: Access token invalid or expired.
+2025-11-11 22:12:54,533 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:12:54,535 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:12:54,535 | INFO | zoho_leave_agent | \U0001f504 Refreshing Zoho access token...
+2025-11-11 22:12:55,689 | ERROR | zoho_leave_agent | \u274c Invalid response from Zoho OAuth: {'error': 'invalid_code'}
+2025-11-11 22:12:55,689 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 165, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 139, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 125, in refresh_access_token
+    raise Exception(f"Zoho token refresh failed: {data.get('error', 'Unknown error')}")
+Exception: Zoho token refresh failed: invalid_code
+2025-11-11 22:13:11,053 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:13:11,054 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:13:11,054 | INFO | zoho_leave_agent | \U0001f504 Refreshing Zoho access token...
+2025-11-11 22:13:11,831 | ERROR | zoho_leave_agent | \u274c Invalid response from Zoho OAuth: {'error': 'invalid_code'}
+2025-11-11 22:13:11,831 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 165, in apply_leave
+    headers = make_headers()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 139, in make_headers
+    token = refresh_access_token()
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 125, in refresh_access_token
+    raise Exception(f"Zoho token refresh failed: {data.get('error', 'Unknown error')}")
+Exception: Zoho token refresh failed: invalid_code
+2025-11-11 22:15:27,799 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:15:27,800 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:15:27,800 | INFO | zoho_leave_agent | \U0001f504 Refreshing Zoho access token...
+2025-11-11 22:15:28,763 | INFO | zoho_leave_agent | \u2705 Access token refreshed successfully.
+2025-11-11 22:15:28,766 | INFO | zoho_leave_agent | \U0001f4e4 Applying leave for employee: 46224000012838001
+2025-11-11 22:15:29,723 | INFO | zoho_leave_agent | Zoho Response [401]: {"response":{"message":"Error occurred","uri":"/api/forms/json/leave/insertRecord","errors":{"code":7218,"message":"Invalid OAuth Scope."},"status":1}}
+
+2025-11-11 22:15:29,723 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 204, in apply_leave
+    raise Exception("Unauthorized: Access token invalid or expired.")
+Exception: Unauthorized: Access token invalid or expired.
+2025-11-11 22:18:19,914 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:18:19,915 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:18:19,915 | INFO | zoho_leave_agent | Refreshing Zoho access token from https://accounts.zoho.in/oauth/v2/token...
+2025-11-11 22:18:20,893 | INFO | zoho_leave_agent | \u2705 Zoho access token refreshed successfully.
+2025-11-11 22:18:20,895 | INFO | zoho_leave_agent | Applying leave for 46224000012838001
+2025-11-11 22:18:21,617 | INFO | zoho_leave_agent | Response [401]: {"response":{"message":"Error occurred","uri":"/api/forms/json/leave/insertRecord","errors":{"code":7218,"message":"Invalid OAuth Scope."},"status":1}}
+
+2025-11-11 22:18:21,617 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 159, in apply_leave
+    raise Exception("Unauthorized: Access token invalid or expired.")
+Exception: Unauthorized: Access token invalid or expired.
+2025-11-11 22:25:43,431 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-11 22:25:43,443 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-11 22:25:43,443 | INFO | zoho_leave_agent | Applying leave for 46224000012838001
+2025-11-11 22:25:44,345 | INFO | zoho_leave_agent | Response [401]: {"response":{"message":"Error occurred","uri":"/api/forms/json/leave/insertRecord","errors":{"code":7218,"message":"Invalid OAuth Scope."},"status":1}}
+
+2025-11-11 22:25:44,345 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 159, in apply_leave
+    raise Exception("Unauthorized: Access token invalid or expired.")
+Exception: Unauthorized: Access token invalid or expired.
+2025-11-12 10:41:16,602 | INFO | zoho_leave_agent | Incoming leave request: {"employee_id":"46224000012838001","leave_type":"46224000003310695","from_date":"2025-11-12","to_date":"2025-11-12","reason":"Fever and rest"}
+2025-11-12 10:41:16,605 | INFO | zoho_leave_agent | Payload ready for Zoho: {'Employee_ID': '46224000012838001', 'Leavetype': '46224000003310695', 'From': '2025-11-12', 'To': '2025-11-12', 'Reason': 'Fever and rest'}
+2025-11-12 10:41:16,605 | INFO | zoho_leave_agent | Refreshing Zoho access token from https://accounts.zoho.in/oauth/v2/token...
+2025-11-12 10:41:17,518 | INFO | zoho_leave_agent | \u2705 Zoho access token refreshed successfully.
+2025-11-12 10:41:17,522 | INFO | zoho_leave_agent | Applying leave for 46224000012838001
+2025-11-12 10:41:18,331 | INFO | zoho_leave_agent | Response [400]: <html><head><title>Zoho CRM - Error</title><link rel="SHORTCUT ICON" href="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;images&#x2f;favicon_cbfca4856ba4bfb37be615b152f95251_.ico" /><link hr
+2025-11-12 10:41:18,332 | ERROR | zoho_leave_agent | Unexpected error in /apply-leave
+Traceback (most recent call last):
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\main.py", line 139, in apply_leave
+    resp = zoho.apply_leave(payload)
+  File "C:\Users\anjal\OneDrive\Desktop\zoho_leave_agent\app\zoho_client.py", line 161, in apply_leave
+    raise Exception("Bad request: Invalid parameters sent to Zoho.")
+Exception: Bad request: Invalid parameters sent to Zoho.

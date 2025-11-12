@@ -1,0 +1,22 @@
+# Core API
+fastapi
+uvicorn
+requests
+
+# Config & Utilities
+python-dotenv
+python-dateutil
+pydantic
+
+# Logging & data handling
+pandas
+
+# NLP (for intent/entity extraction)
+transformers
+torch
+sentencepiece   # required by some transformer models
+scikit-learn    # useful for vectorizer/classifier-based NLP
+
+# Optional – for better date parsing and NER
+spacy
+dateparser
